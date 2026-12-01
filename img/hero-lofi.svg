@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cozy pastel night window lo-fi illustration">
+  <defs>
+    <linearGradient id="lofiSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13162b"/>
+      <stop offset="55%" stop-color="#27254d"/>
+      <stop offset="100%" stop-color="#19162e"/>
+    </linearGradient>
+    <radialGradient id="lofiLamp" cx="72%" cy="68%" r="36%">
+      <stop offset="0%" stop-color="#ffb88c" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#13162b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#lofiSky)"/>
+  <!-- Distant city skyline -->
+  <path d="M0 700 L0 520 L140 520 L140 460 L260 460 L260 540 L420 540 L420 410 L560 410 L560 500 L760 500 L760 440 L920 440 L920 530 L1140 530 L1140 450 L1320 450 L1320 520 L1600 520 L1600 700 Z" fill="#1b1c3a"/>
+  <!-- Soft crescent moon -->
+  <circle cx="1180" cy="210" r="64" fill="#fde4cf" opacity="0.82"/>
+  <circle cx="1205" cy="195" r="58" fill="#181934"/>
+  <!-- Window frame overlay -->
+  <rect x="260" y="110" width="1080" height="630" rx="12" fill="none" stroke="#100f24" stroke-width="24"/>
+  <line x1="800" y1="110" x2="800" y2="740" stroke="#100f24" stroke-width="18"/>
+  <line x1="260" y1="450" x2="1340" y2="450" stroke="#100f24" stroke-width="14"/>
+  <rect width="1600" height="900" fill="url(#lofiLamp)"/>
+  <!-- Desk sill & warm lamp silhouette -->
+  <rect x="0" y="730" width="1600" height="170" fill="#100f24"/>
+  <polygon points="1110,600 1210,600 1235,660 1085,660" fill="#ffb88c" opacity="0.72"/>
+  <rect x="1152" y="660" width="16" height="70" fill="#2d294e"/>
+  <rect x="1115" y="722" width="90" height="12" rx="6" fill="#2d294e"/>
+  <!-- Potted plant -->
+  <polygon points="410,665 480,665 468,730 422,730" fill="#3a3361"/>
+  <ellipse cx="445" cy="635" rx="38" ry="34" fill="#5e6b9c" opacity="0.7"/>
+</svg>

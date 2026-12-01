@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dim smoky jazz lounge illustration">
+  <defs>
+    <radialGradient id="jazzSpot" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#e0a96d" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#5c351e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0a0705"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#0c0806"/>
+  <rect width="1600" height="900" fill="url(#jazzSpot)"/>
+  <!-- Stage curtains -->
+  <path d="M0 0 L280 0 Q220 450 260 900 L0 900 Z" fill="#2b0d0d" opacity="0.72"/>
+  <path d="M1600 0 L1320 0 Q1380 450 1340 900 L1600 900 Z" fill="#2b0d0d" opacity="0.72"/>
+  <!-- Subtle brass vinyl & stand silhouettes -->
+  <circle cx="800" cy="440" r="210" fill="none" stroke="#d49b54" stroke-width="2" opacity="0.24"/>
+  <circle cx="800" cy="440" r="155" fill="none" stroke="#d49b54" stroke-width="1.5" opacity="0.2"/>
+  <circle cx="800" cy="440" r="46" fill="#8f5b28" opacity="0.25"/>
+  <!-- Smoky wisps -->
+  <path d="M400 720 Q560 580 760 630 T1180 540" fill="none" stroke="#f5e6d3" stroke-width="32" stroke-linecap="round" opacity="0.04"/>
+  <path d="M320 620 Q590 480 860 530 T1320 430" fill="none" stroke="#e0a96d" stroke-width="24" stroke-linecap="round" opacity="0.04"/>
+  <!-- Lounge floor -->
+  <rect x="0" y="740" width="1600" height="160" fill="#070403"/>
+</svg>
